@@ -1,0 +1,28 @@
+date,merchant,category,amount
+2024-01-05,WorldLink Internet,Internet,1500
+2024-01-10,NEA Electricity,Utilities,2500
+2024-01-12,NTC Topup,Mobile Recharge,500
+2024-01-15,Netflix,Subscription,399
+2024-01-20,Spotify,Subscription,199
+2024-01-25,Kathmandu Shopping,Shopping,3200
+2024-02-05,WorldLink Internet,Internet,1500
+2024-02-10,NEA Electricity,Utilities,2800
+2024-02-12,NTC Topup,Mobile Recharge,500
+2024-02-15,Netflix,Subscription,399
+2024-02-18,Gym Fitness,Membership,2000
+2024-02-20,Spotify,Subscription,199
+2024-02-28,Kathmandu Shopping,Shopping,1500
+2024-03-05,WorldLink Internet,Internet,1500
+2024-03-08,Essentials Plus,Shopping,4500
+2024-03-10,NEA Electricity,Utilities,2500
+2024-03-12,NTC Topup,Mobile Recharge,500
+2024-03-15,Netflix,Subscription,399
+2024-03-18,Gym Fitness,Membership,2000
+2024-03-20,Spotify,Subscription,199
+2024-03-25,Online Books,Shopping,1200
+2024-04-05,WorldLink Internet,Internet,1500
+2024-04-10,NEA Electricity,Utilities,2600
+2024-04-12,NTC Topup,Mobile Recharge,500
+2024-04-15,Netflix,Subscription,399
+2024-04-20,Spotify,Subscription,199
+2024-04-28,Kathmandu Shopping,Shopping,2800
